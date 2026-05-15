@@ -4,36 +4,29 @@
 
 A community skill that lets a Grok 4.3 orchestrator plan with you, then dispatch swarms of specialized Grok execution agents inside isolated TMUX sessions. Full integration with Hermes native kanban for task tracking, review gates, and "approve or kick-back" loops.
 
-## Quick Install
+## Quick Install (one command)
 
 ```bash
-# Clone
-git clone https://github.com/r0b0tlab/grok-swarms.git
-cd grok-swarms
-
-# Install into Hermes (recommended)
-hermes skills install ./SKILL.md --name grok-swarms
-
-# Or symlink for development
-ln -s "$(pwd)/SKILL.md" ~/.hermes/skills/grok-swarms/SKILL.md
+git clone https://github.com/r0b0tlab/grok-swarms.git && \
+hermes skills install ./grok-swarms/SKILL.md --name grok-swarms
 ```
 
 ## Features
 
 - Grok 4.3 orchestrator collaborates on project plans
-- Dynamic model selection per sub-task (Grok variants)
+- Dynamic model selection per sub-task (any Grok variant)
 - Isolated TMUX environments per execution agent
-- Hermes kanban as the single source of truth for work
+- Hermes kanban as the single source of truth
 - Built-in review/approve/kick-back workflow
-- Ready for community contribution and reuse
+- Community-ready and reusable
 
 ## Usage
 
-Load the skill and say:
+After installing, load the skill and say:
 
-> "Start a grok-swarm for building a new feature in my repo. Work with me on the plan then spawn executors."
+> "Start a grok-swarm for building the new auth system. Work with me on the plan then spawn executors."
 
-See [SKILL.md](SKILL.md) for the full orchestration protocol.
+See [SKILL.md](SKILL.md) for the complete orchestration protocol.
 
 ## Project Structure
 
@@ -43,11 +36,11 @@ grok-swarms/
 ├── README.md
 ├── LICENSE
 ├── references/
+│   ├── acceptance-criteria-template.md
 │   ├── kanban-review-loop.md
 │   ├── tmux-spawn-patterns.md
-│   └── grok-model-config.md
+│   └── grok-model-config.md   # add this if you create it
 └── scripts/
-    └── spawn-executor.sh
 ```
 
 ## License
@@ -56,6 +49,6 @@ MIT — see LICENSE
 
 ## Credits
 
-Created by @mr-r0b0t (r0b0tlab) following agentskills.io and Hermes Agent developer standards.
+Created by @mr-r0b0t (r0b0tlab). Follows agentskills.io + Hermes developer standards.
 
-Contributions welcome via PRs.
+PRs welcome.
