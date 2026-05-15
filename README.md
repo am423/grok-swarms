@@ -7,7 +7,7 @@ A community skill that lets a Grok 4.3 orchestrator plan with you, then dispatch
 ## Quick Install (one command)
 
 ```bash
-git clone https://github.com/r0b0tlab/grok-swarms.git && \
+git clone https://github.com/am423/grok-swarms.git && \
 hermes skills install ./grok-swarms/SKILL.md --name grok-swarms
 ```
 
