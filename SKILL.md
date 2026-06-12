@@ -7,6 +7,9 @@ metadata:
   author: r0b0tlab
   tags: [multi-agent, tmux, kanban, grok, orchestration, swarms]
   related_skills: [tmux-agent-teams, hermes-agent, writing-plans, kanban-orchestrator]
+metadata:
+  hermes:
+    tags: [.]
 ---
 
 # Grok Swarms
